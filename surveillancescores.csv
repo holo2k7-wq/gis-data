@@ -1,0 +1,34 @@
+Country,Continent,FH_InternetFreedom,RSF_PressFreedom,AIGS_AI_Surveillance,SurveillanceScore,Note
+China,Asia,9,21,10,10.0,"Very low internet + press freedom, extensive AI surveillance"
+Iran,Asia,12,19,9,9.5,"Heavy censorship, strong control over media & internet"
+Japan,Asia,76,86,5,4.0,"Relatively free but some AI surveillance deployments"
+India,Asia,49,40,7,7.0,"Significant internet limits + AI use for policing"
+
+Russia,Europe,30,33,9,8.5,"Strong censorship, propaganda, and AI-enabled surveillance"
+Germany,Europe,79,88,4,3.5,"High freedom but some smart-city / CCTV + AI use"
+France,Europe,77,83,4,3.8,"Mostly free, expanding AI surveillance in cities"
+Hungary,Europe,60,50,6,6.2,"Press captured, some surveillance tech; shrinking civic freedoms"
+
+United States,North America,75,72,8,5.5,"High formal freedoms + extensive state & private surveillance"
+Canada,North America,86,88,3,2.5,"Very high freedom, limited but present surveillance tech"
+Mexico,North America,60,55,6,6.0,"Violence vs journalists, some surveillance systems"
+Cuba,North America,20,21,7,9.0,"Heavily censored & controlled media, monitored internet"
+
+Brazil,South America,65,56,6,5.8,"Free-ish but growing urban surveillance networks"
+Argentina,South America,70,72,4,4.0,"Medium surveillance, reasonably free media"
+Venezuela,South America,30,27,7,8.7,"High censorship, blocking, and monitoring"
+Chile,South America,86,82,3,2.8,"High freedom, modest surveillance"
+
+Egypt,Africa,26,33,8,9.0,"Systematic repression and surveillance"
+South Africa,Africa,73,77,4,3.8,"Relatively free but some surveillance tools deployed"
+Ethiopia,Africa,30,42,6,7.8,"Shutdowns, censorship, and surveillance expansion"
+Nigeria,Africa,53,50,6,6.3,"Press pressures + some surveillance tech, anti-protest control"
+
+Saudi Arabia,Asia,24,24,8,9.2,"Strong censorship, repression, AI surveillance use"
+Turkey,Asia,37,31,8,8.8,"Harsh on journalists, blocking & monitoring"
+United Arab Emirates,Asia,46,50,9,7.5,"High-tech surveillance, limits on dissent"
+
+Australia,Oceania,80,88,4,3.2,"High freedom, some AI/CCTV, metadata retention laws"
+New Zealand,Oceania,88,90,3,2.0,"Very high freedom, relatively light surveillance"
+Fiji,Oceania,55,60,4,5.0,"Some constraints on media & political expression"
+Papua New Guinea,Oceania,58,63,2,4.5,"Limited infrastructure, moderate freedom"
